@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative h-[calc(100vh-80px)] w-full flex items-center justify-center text-white">
       <Image
-        src="https://storage.googleapis.com/heidless_case_studies/c-fitness-coach/homepage-hero.jpg"
+        src="https://storage.googleapis.com/heidless_case_studies/c-life-coach/images-live/homepage-hero.jpg"
         alt="Person working out in a modern gym"
         fill
         style={{ objectFit: 'cover' }}
@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/60 z-10"></div>
       <div className="relative z-20 container px-4 md:px-6 text-center space-y-6">
         <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-6xl md:text-7xl">
-          <span className="text-primary">Forge</span> Your Strongest <span className="text-primary">Self</span>
+          <span className="text-accent">Forge</span> Your Strongest <span className="text-accent">Self</span>
         </h1>
         <p className="max-w-[700px] mx-auto text-lg md:text-xl text-neutral-200">
           Personalized fitness coaching that syncs with your life and goals. Stop wishing, start doing.
