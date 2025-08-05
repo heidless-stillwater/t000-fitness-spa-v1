@@ -16,10 +16,10 @@ export default function About() {
             </p>
           </div>
           <Image
-            src="https://placehold.co/550x550.png"
+            src="https://storage.googleapis.com/heidless_case_studies/c-fitness-coach/live-about-trainer-headshot.jpg"
             alt="Fitness Coach"
-            width={550}
-            height={550}
+            width={400}
+            height={400}
             data-ai-hint="fitness coach"
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover"
           />
