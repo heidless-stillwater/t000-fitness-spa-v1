@@ -44,6 +44,7 @@ const descriptiveThemeNames: Record<string, string> = {
   SET_1_PALETTE_8: 'Vaporwave Violet',
   SET_1_PALETTE_9: 'Growth Green',
   SET_1_PALETTE_10: 'Azure Gleam',
+  SET_1_PALETTE_11: 'Cyber Sapphire',
 };
 
 function getDescriptiveThemeName(themeName: string): string {
