@@ -20,7 +20,7 @@ export default function Hero() {
           <span className="text-accent">Forge</span> Your Strongest <span className="text-accent">Self</span>
         </h1>
         <p className="max-w-[700px] mx-auto text-lg md:text-xl text-neutral-200">
-          Personalized fitness coaching that syncs with your life and goals. Stop wishing, start doing.
+          Personalized EXTREME fitness coaching that syncs with your life and goals. Stop wishing, start doing.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button asChild size="lg" className="text-[17px]">

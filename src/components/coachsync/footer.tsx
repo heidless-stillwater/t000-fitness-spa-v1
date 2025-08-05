@@ -9,7 +9,6 @@ export default function Footer() {
     <footer className="w-full bg-card border-t text-card-foreground">
       <div className="container mx-auto px-4 md:px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Column 1: About Us */}
           <div className="space-y-4">
             <Link href="#home" className="flex items-center gap-2">
               <Dumbbell className="h-8 w-8 text-primary" />
@@ -20,7 +19,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Column 2: Contact Info & Legal */}
           <div className="space-y-4">
             <h4 className="font-headline text-lg font-semibold">Contact Info</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
@@ -35,7 +33,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3: Quick Links */}
           <div className="space-y-4">
             <h4 className="font-headline text-lg font-semibold">Quick Links</h4>
             <ul className="space-y-2 text-sm">
@@ -47,7 +44,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Stay Updated */}
           <div className="space-y-4">
             <h4 className="font-headline text-lg font-semibold">Stay Updated</h4>
             <p className="text-sm text-muted-foreground">Subscribe to our newsletter for the latest fitness tips and offers.</p>
