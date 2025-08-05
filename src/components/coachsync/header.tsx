@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
+import { ThemeSwitcher } from '../theme-switcher';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -55,8 +56,10 @@ export default function Header() {
           <Button asChild>
             <Link href="#contact">Start Here</Link>
           </Button>
+          <ThemeSwitcher />
         </div>
-        <div className="md:hidden">
+        <div className="md:hidden flex items-center gap-2">
+          <ThemeSwitcher />
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon">
