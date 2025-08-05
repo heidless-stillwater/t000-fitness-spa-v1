@@ -75,8 +75,8 @@ export const bespokeThemes: ThemeDefinition[] = [
     name: 'Coolish Slate',
     category: 'bespokeThemes',
     swatchColor: '248 80% 66%',
-    light: { '--background': '212 22% 95%', '--foreground': '212 25% 22%', '--card': '0 0% 100%', '--card-foreground': '212 25% 22%', '--popover': '0 0% 100%', '--popover-foreground': '212 25% 22%', '--primary': '248 80% 66%', '--primary-foreground': '0 0% 100%', '--secondary': '211 15% 69%', '--secondary-foreground': '212 25% 22%', '--muted': '211 15% 69%', '--muted-foreground': '211 15% 49%', '--accent': '181 100% 41%', '--accent-foreground': '0 0% 100%', '--destructive': '0 84% 60%', '--destructive-foreground': '0 0% 100%', '--border': '211 15% 69%', '--input': '211 15% 69%', '--ring': '248 80% 66%', },
-    dark: { '--background': '212 22% 15%', '--foreground': '212 22% 85%', '--card': '212 22% 20%', '--card-foreground': '212 22% 85%', '--popover': '212 22% 20%', '--popover-foreground': '212 22% 85%', '--primary': '248 80% 76%', '--primary-foreground': '212 22% 15%', '--secondary': '211 15% 50%', '--secondary-foreground': '212 22% 85%', '--muted': '211 15% 50%', '--muted-foreground': '211 15% 70%', '--accent': '181 100% 51%', '--accent-foreground': '212 22% 15%', '--destructive': '0 84% 70%', '--destructive-foreground': '0 0% 100%', '--border': '211 15% 50%', '--input': '211 15% 50%', '--ring': '248 80% 76%', },
+    light: { '--background': '212 22% 95%', '--foreground': '212 25% 22%', '--card': '0 0% 100%', '--card-foreground': '212 25% 22%', '--popover': '0 0% 100%', '--popover-foreground': '212 25% 22%', '--primary': '248 80% 66%', '--primary-foreground': '0 0% 100%', '--secondary': '211 15% 69%', '--secondary-foreground': '212 25% 22%', '--muted': '211 15% 69%', '--muted-foreground': '211 15% 49%', '--accent': '181 100% 41%', '--accent-foreground': '0 0% 100%', '--destructive': '0 84.2% 60.2%', '--destructive-foreground': '0 0% 100%', '--border': '211 15% 69%', '--input': '211 15% 69%', '--ring': '248 80% 66%', },
+    dark: { '--background': '212 22% 15%', '--foreground': '212 22% 85%', '--card': '212 22% 20%', '--card-foreground': '212 22% 85%', '--popover': '212 22% 20%', '--popover-foreground': '212 22% 85%', '--primary': '248 80% 76%', '--primary-foreground': '212 22% 15%', '--secondary': '211 15% 50%', '--secondary-foreground': '212 22% 85%', '--muted': '211 15% 50%', '--muted-foreground': '211 15% 70%', '--accent': '181 100% 51%', '--accent-foreground': '212 22% 15%', '--destructive': '0 84.2% 60.2%', '--destructive-foreground': '0 0% 100%', '--border': '211 15% 50%', '--input': '211 15% 50%', '--ring': '248 80% 76%', },
   },
   {
     name: 'Fuchsia & Cyan',
@@ -90,7 +90,7 @@ export const bespokeThemes: ThemeDefinition[] = [
     category: 'bespokeThemes',
     swatchColor: '211 78% 46%',
     light: { '--background': '231 48% 94%', '--foreground': '0 0% 13%', '--card': '0 0% 100%', '--card-foreground': '0 0% 13%', '--popover': '0 0% 100%', '--popover-foreground': '0 0% 13%', '--primary': '211 78% 46%', '--primary-foreground': '0 0% 100%', '--secondary': '0 0% 62%', '--secondary-foreground': '0 0% 13%', '--muted': '0 0% 62%', '--muted-foreground': '0 0% 40%', '--accent': '45 100% 51%', '--accent-foreground': '0 0% 13%', '--destructive': '0 65% 51%', '--destructive-foreground': '0 0% 100%', '--border': '0 0% 62%', '--input': '0 0% 62%', '--ring': '211 78% 46%', },
-    dark: { '--background': '0 0% 13%', '--foreground': '231 48% 94%', '--card': '0 0% 10%', '--card-foreground': '231 48% 94%', '--popover': '0 0% 10%', '--popover-foreground': '231 48% 94%', '--primary': '211 78% 66%', '--primary-foreground': '0 0% 13%', '--secondary': '0 0% 30%', '--secondary-foreground': '231 48% 94%', '--muted': '0 0% 30%', '--muted-foreground': '0 0% 70%', '--accent': '45 100% 51%', '--accent-foreground': '0 0% 13%', '--destructive': '0 65% 61%', '--destructive-foreground': '0 0% 13%', '--border': '0 0% 30%', '--input': '0 0% 30%', '--ring': '211 78% 66%', },
+    dark: { '--background': '0 0% 13%', '--foreground': '231 48% 94%', '--card': '0 0% 10%', '--card-foreground': '231 48% 94%', '--popover': '0 0% 10%', '--popover-foreground': '231 48% 94%', '--primary': '211 78% 66%', '--primary-foreground': '0 0% 13%', '--secondary': '0 0% 30%', '--secondary-foreground': '231 48% 94%', '--muted': '0 0% 30%', '--muted-foreground': '0 0% 70%', '--accent': '45 100% 51%', '--accent-foreground': '0 0% 13%', '--destructive': '0 65% 51%', '--destructive-foreground': '0 0% 100%', '--border': '0 0% 30%', '--input': '0 0% 30%', '--ring': '211 78% 66%', },
   },
   {
     name: 'Indigo Night',
@@ -104,7 +104,7 @@ export const bespokeThemes: ThemeDefinition[] = [
     category: 'bespokeThemes',
     swatchColor: '134 61% 40%',
     light: { '--background': '120 100% 98%', '--foreground': '210 10% 23%', '--card': '0 0% 100%', '--card-foreground': '210 10% 23%', '--popover': '0 0% 100%', '--popover-foreground': '210 10% 23%', '--primary': '134 61% 40%', '--primary-foreground': '0 0% 100%', '--secondary': '208 7% 48%', '--secondary-foreground': '0 0% 100%', '--muted': '208 7% 48%', '--muted-foreground': '208 7% 30%', '--accent': '211 100% 50%', '--accent-foreground': '0 0% 100%', '--destructive': '354 70% 54%', '--destructive-foreground': '0 0% 100%', '--border': '208 7% 48%', '--input': '208 7% 48%', '--ring': '134 61% 40%', },
-    dark: { '--background': '210 10% 15%', '--foreground': '120 100% 98%', '--card': '210 10% 20%', '--card-foreground': '120 100% 98%', '--popover': '210 10% 20%', '--popover-foreground': '120 100% 98%', '--primary': '134 61% 50%', '--primary-foreground': '0 0% 100%', '--secondary': '208 7% 35%', '--secondary-foreground': '0 0% 100%', '--muted': '208 7% 35%', '--muted-foreground': '208 7% 60%', '--accent': '211 100% 60%', '--accent-foreground': '0 0% 100%', '--destructive': '354 70% 64%', '--destructive-foreground': '0 0% 100%', '--border': '208 7% 35%', '--input': '208 7% 35%', '--ring': '134 61% 50%', },
+    dark: { '--background': '210 10% 15%', '--foreground': '120 100% 98%', '--card': '210 10% 20%', '--card-foreground': '120 100% 98%', '--popover': '210 10% 20%', '--popover-foreground': '120 100% 98%', '--primary': '134 61% 50%', '--primary-foreground': '0 0% 100%', '--secondary': '208 7% 35%', '--secondary-foreground': '0 0% 100%', '--muted': '208 7% 35%', '--muted-foreground': '208 7% 60%', '--accent': '211 100% 60%', '--accent-foreground': '0 0% 100%', '--destructive': '354 70% 54%', '--destructive-foreground': '0 0% 100%', '--border': '208 7% 35%', '--input': '208 7% 35%', '--ring': '134 61% 50%', },
   },
 ];
 
@@ -192,8 +192,8 @@ export const customThemes: ThemeDefinition[] = [
     {
       name: 'SET_1_PALETTE_4',
       category: 'customThemes',
-      light: { '--background': '220 20% 96%', '--foreground': '224 10% 16%', '--card': '0 0% 100%', '--card-foreground': '224 10% 16%', '--popover': '0 0% 100%', '--popover-foreground': '224 10% 16%', '--primary': '248 80% 66%', '--primary-foreground': '0 0% 100%', '--secondary': '220 10% 60%', '--secondary-foreground': '224 10% 16%', '--muted': '220 10% 60%', '--muted-foreground': '220 10% 40%', '--accent': '185 100% 50%', '--accent-foreground': '0 0% 100%', '--destructive': '0 84% 60%', '--destructive-foreground': '0 0% 100%', '--border': '220 10% 60%', '--input': '220 10% 60%', '--ring': '248 80% 66%', },
-      dark: { '--background': '224 10% 16%', '--foreground': '220 20% 96%', '--card': '224 10% 20%', '--card-foreground': '220 20% 96%', '--popover': '224 10% 20%', '--popover-foreground': '220 20% 96%', '--primary': '248 80% 66%', '--primary-foreground': '224 10% 16%', '--secondary': '220 10% 40%', '--secondary-foreground': '220 20% 96%', '--muted': '220 10% 40%', '--muted-foreground': '220 10% 60%', '--accent': '185 100% 50%', '--accent-foreground': '224 10% 16%', '--destructive': '0 84% 60%', '--destructive-foreground': '220 20% 96%', '--border': '220 10% 40%', '--input': '220 10% 40%', '--ring': '248 80% 66%', },
+      light: { '--background': '220 20% 96%', '--foreground': '224 10% 16%', '--card': '0 0% 100%', '--card-foreground': '224 10% 16%', '--popover': '0 0% 100%', '--popover-foreground': '224 10% 16%', '--primary': '248 80% 66%', '--primary-foreground': '0 0% 100%', '--secondary': '220 10% 60%', '--secondary-foreground': '224 10% 16%', '--muted': '220 10% 60%', '--muted-foreground': '220 10% 40%', '--accent': '185 100% 50%', '--accent-foreground': '0 0% 100%', '--destructive': '0 84.2% 60.2%', '--destructive-foreground': '0 0% 100%', '--border': '220 10% 60%', '--input': '220 10% 60%', '--ring': '248 80% 66%', },
+      dark: { '--background': '224 10% 16%', '--foreground': '220 20% 96%', '--card': '224 10% 20%', '--card-foreground': '220 20% 96%', '--popover': '224 10% 20%', '--popover-foreground': '220 20% 96%', '--primary': '248 80% 66%', '--primary-foreground': '224 10% 16%', '--secondary': '220 10% 40%', '--secondary-foreground': '220 20% 96%', '--muted': '220 10% 40%', '--muted-foreground': '220 10% 60%', '--accent': '185 100% 50%', '--accent-foreground': '224 10% 16%', '--destructive': '0 84.2% 60.2%', '--destructive-foreground': '220 20% 96%', '--border': '220 10% 40%', '--input': '220 10% 40%', '--ring': '248 80% 66%', },
     },
     {
       name: 'SET_1_PALETTE_5',
@@ -319,6 +319,53 @@ export const customThemes: ThemeDefinition[] = [
         '--ring': '195 85% 41%',
       },
     },
+    {
+      name: 'SET_1_PALETTE_12',
+      category: 'customThemes',
+      swatchColor: '145 63% 49%',
+      light: {
+        '--background': '135 100% 97%',
+        '--foreground': '240 10% 3.9%',
+        '--card': '0 0% 100%',
+        '--card-foreground': '240 10% 3.9%',
+        '--popover': '0 0% 100%',
+        '--popover-foreground': '240 10% 3.9%',
+        '--primary': '145 63% 49%',
+        '--primary-foreground': '145 50% 98%',
+        '--secondary': '240 4.8% 95.9%',
+        '--secondary-foreground': '240 5.9% 10%',
+        '--muted': '240 4.8% 95.9%',
+        '--muted-foreground': '240 3.8% 46.1%',
+        '--accent': '207 70% 53%',
+        '--accent-foreground': '0 0% 98%',
+        '--destructive': '0 84.2% 60.2%',
+        '--destructive-foreground': '0 0% 98%',
+        '--border': '240 5.9% 90%',
+        '--input': '240 5.9% 90%',
+        '--ring': '145 63% 49%',
+      },
+      dark: {
+        '--background': '240 10% 3.9%',
+        '--foreground': '0 0% 98%',
+        '--card': '240 10% 3.9%',
+        '--card-foreground': '0 0% 98%',
+        '--popover': '240 10% 3.9%',
+        '--popover-foreground': '0 0% 98%',
+        '--primary': '145 63% 49%',
+        '--primary-foreground': '145 50% 98%',
+        '--secondary': '240 3.7% 15.9%',
+        '--secondary-foreground': '0 0% 98%',
+        '--muted': '240 3.7% 15.9%',
+        '--muted-foreground': '240 5% 64.9%',
+        '--accent': '207 70% 53%',
+        '--accent-foreground': '0 0% 98%',
+        '--destructive': '0 62.8% 30.6%',
+        '--destructive-foreground': '0 0% 98%',
+        '--border': '240 3.7% 15.9%',
+        '--input': '240 3.7% 15.9%',
+        '--ring': '145 63% 49%',
+      },
+    }
 ];
 
 export const appThemes: Record<ThemeCategory, ThemeDefinition[]> = {
