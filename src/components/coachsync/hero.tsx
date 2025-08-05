@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative h-[calc(100vh-80px)] w-full flex items-center justify-center text-white">
       <Image
-        src="https://storage.googleapis.com/heidless_case_studies/c-life-coach/images-live/homepage-hero.jpg"
+        src="https://storage.googleapis.com/heidless_case_studies/c-fitness-coach/homepage-hero.jpg"
         alt="Person working out in a modern gym"
         fill
         style={{ objectFit: 'cover' }}
