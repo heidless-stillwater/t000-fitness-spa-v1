@@ -33,7 +33,7 @@ const prompt = ai.definePrompt({
   input: {schema: GenerateFitnessTipInputSchema},
   output: {schema: GenerateFitnessTipOutputSchema},
   prompt: `You are a personal fitness coach. A user will provide their fitness goal, fitness level, time available and equipment available.
-  Provide a single, actionable fitness tip tailored to the user's specific situation.
+  Provide a single, actionable fitness tip tailored to the user\'s specific situation.
 
   Fitness Goal: {{{fitnessGoal}}}
   Experience Level: {{{experienceLevel}}}
